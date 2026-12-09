@@ -1,104 +1,34 @@
-<div align="center">
-
 # Santiago Martínez
 
-**Software Engineering Student · Fullstack Developer · UI/UX Architect**
+**Software Engineering student · Full Stack Developer** · León, Mexico
 
-Building legacy-to-web migration systems, cross-platform apps, and minimalist interfaces.
+I build production software for restaurants and events, built around how the business actually runs: purchasing, inventory, recipes, and sales. For the past year I've worked with PHP and SQL Server on the backend, plus Android and Flutter on devices that have to keep working in a busy kitchen.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TU-USERNAME)
+University projects in data center design and AWS with Terraform showed me I want to work where software meets the infrastructure that powers AI.
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/santiago-mart%C3%ADnez-ju%C3%A1rez-424889332/) · Open to full stack, cloud, and infrastructure internships and part-time roles: 20 h/week from January 2027, remote or on-site in León.
 
----
+## Work
 
-### About
+**Full Stack Developer at Easy Rest** (Dec 2025 – present), a small software company in León. The code is private, so here is what it does:
 
-Software engineering student at Universidad La Salle Bajío (4th semester) and junior developer with hands-on experience migrating enterprise desktop systems to modern web architectures. I work daily with production databases (275+ tables), legacy C# codebases, and PHP backend services.
+- **Easy Rest WEB**, a point of sale used by 20+ restaurants and branches from León to Vallarta: purchasing, inventory, recipes, and payroll, with role-based access control and CSRF protection.
+- **Inventory reports** that show owners which supplies move most, so they can decide what to buy, promote, or drop.
+- **Restructured databases** with the team, replacing scattered tables with related ones so reports and the API combine data reliably.
+- **Easy Events** ([easyevents.mx](https://easyevents.mx)): guest management with QR passes, used at an event with about 100 guests.
+- **Easy Order**, an online ordering app with a PHP API on SQL Server, now in production.
 
-My design philosophy leans toward neominimalism — structured Bento Grid layouts, deep whitespace, and intentional color systems (corporate green, cream, navy).
+## Projects you can open
 
----
+| Project | What it is | Stack |
+|---|---|---|
+| [AguaFix III: infrastructure](https://github.com/LibraryOfKnowledge/Examen-Parcial---Agua-Fix-III-Infra) | Infrastructure as code for an app on AWS: EC2, S3, a domain, and automatic deployment | Terraform, AWS, GitHub Actions, Docker |
+| [Ch VIBE iOS](https://github.com/LibraryOfKnowledge/iOS-ChVibe) | Admin app for a cap brand: catalog, customers, and orders with a SwiftData cart | Swift, SwiftUI, SwiftData, REST API |
+| [Lost-Pet-API](https://github.com/LibraryOfKnowledge/Lost-Pet-API) | REST API to report lost and found pets | NestJS, PostgreSQL, Redis, Docker |
+| [Agua-Fix](https://github.com/LibraryOfKnowledge/Agua-Fix) | API to report water leaks with photos and track repairs | NestJS, PostgreSQL, AWS S3, GitHub Actions |
 
-### Tech Stack
+Also: **Data Center Lote 9**, a Tier III data center my team of 6 designed for the Hyperconvergence course, with me as project coordinator. The proposal and render are on my LinkedIn.
 
-**Frontend & Cross-Platform**
+## Stack
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Backend**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
-![C Sharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-**Databases**
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-
-**Infrastructure & DevOps**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
----
-
-### Work Experience
-
-**Junior Software Developer** — *Current*
-- Migrating a C# desktop POS system (EasyRest) to a frameworkless PHP MVC web application, module by module.
-- Working with a remote SQL Server production database (275+ tables) — writing complex queries, managing soft-deletes, and auditing UI flows.
-- Building internal tools for restaurant operations: order management, inventory control, and reporting.
-
----
-
-### Projects
-
-**EasyRest Migration** — Legacy-to-Web  
-`PHP` `SQL Server` `MVC` `AJAX` `PDO`  
-Enterprise POS system migration from C# desktop (ADODB) to a modern PHP web architecture. Server-side validation, minimal JSON payloads, modular migration strategy.
-
-**Circular Economy Platform** — School CI/CD Project  
-`React` `Node.js` `Supabase` `MercadoPago` `Vercel` `Render`  
-Children's clothing rental/purchase platform with a full CI/CD pipeline. Collaborative project with QA workflows, staging environments, and automated deployments.
-
----
-
-### Infrastructure & Systems
-
-This semester I've been working with virtualized environments and network services:
-
-- **Mail Server Administration**: Deployed a Zimbra mail server on Ubuntu (VMware), resolved compatibility issues with Ubuntu 24.04 using community-built packages, and configured Thunderbird for end-to-end email on Windows host.
-- **Virtualization**: Hyper-V and VMware bridge networking, WSL for local development.
-- **NoSQL**: Designed MongoDB Atlas collections with aggregation pipelines ($lookup, $unwind) for multi-project database architectures.
-  
----
-
-### Approach
-
-```
-// How I work
-const methodology = {
-  architecture: "Subtraction Engineering — remove before adding",
-  decomposition: "Micro-Feature Decomposition — one small piece at a time",
-  metrics: "Throughput over velocity — predictability matters",
-  design: "Neominimalism — Bento Grid, deep whitespace, intentional color",
-};
-```
-
----
-
-<div align="center">
-
-*"The ability to simplify means to eliminate the unnecessary so that the necessary may speak."* — Hans Hofmann
-
-</div>
+PHP · SQL Server · JavaScript · Python · Swift · Dart · Flutter · Android · Node.js · NestJS · MySQL · PostgreSQL · AWS (EC2, S3) · Terraform · Docker · GitHub Actions · Git
