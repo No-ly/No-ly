@@ -6,7 +6,7 @@ I build production software for restaurants and events, built around how the bus
 
 University projects in data center design and AWS with Terraform showed me I want to work where software meets the infrastructure that powers AI.
 
-[LinkedIn](https://www.linkedin.com/in/santiago-mart%C3%ADnez-ju%C3%A1rez-424889332/) · Open to full stack, cloud, and infrastructure internships and part-time roles: 20 h/week from January 2027, remote or on-site in León.
+[LinkedIn](https://www.linkedin.com/in/santiago-mart%C3%ADnez-ju%C3%A1rez-424889332/) · Open to full stack, cloud, and infrastructure internships and part-time roles: 30 h/week from January 2027, remote or on-site in León.
 
 ## Work
 
